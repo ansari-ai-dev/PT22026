@@ -7,7 +7,7 @@ Student: ANSARI MOHAMMAD ESA (ID 20243120082)
 | Exercise 1 | `exercise1-portfolio/` | Portfolio website served by Nginx (single container) | 8081 | Done |
 | Exercise 2 | `exercise2-wordpress/` | WordPress + MySQL with Docker Compose, two volumes | 8082 | Done |
 | Exercise 3 | `exercise3-student-management/` | PHP/Apache + MySQL student CRUD app with Docker Compose | 8083 | Done |
-| Optional Exercise 4 | `optional-exercise4-github-profile/` | GitHub profile homepage | - | Not attempted (optional) |
+| Optional Exercise 4 | `optional-exercise4-github-profile/` | GitHub profile homepage | - | Done (optional): see optional-exercise4-github-profile/README.md |
 | Homework 5 | `homework5-ml-app/` | Spam classifier (scikit-learn + FastAPI) in one container, accuracy 98.35% | 8084 | Done |
 | Homework 6 | `homework6-multicontainer/` | Task Management app: Nginx frontend, FastAPI backend, MySQL, one Compose file | 8085 / 8086 | Done |
 
