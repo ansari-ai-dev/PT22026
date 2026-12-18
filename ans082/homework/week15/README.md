@@ -4,7 +4,7 @@ Exercises (folder exercises):
 - exercises/exercise1-portfolio: portfolio website on Nginx
 - exercises/exercise2-wordpress: WordPress + MySQL with Docker Compose
 - exercises/exercise3-student-management: PHP + MySQL student management system
-Optional Exercise 4 was not done.
+Optional Exercise 4 (GitHub profile): see exercises/optional-exercise4-github-profile.
 
 Homework:
 - homework5-ml-app: Email/SMS spam classifier in Docker (Homework 5)
